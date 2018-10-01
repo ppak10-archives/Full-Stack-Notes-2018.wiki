@@ -1,1 +1,1 @@
-# Setting up Environment Variables to use with Flask
+# Setting up Environment Variables for Flask
