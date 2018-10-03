@@ -5,5 +5,5 @@
    1. [Getting Started](https://github.com/ppak10/Flask-React-Notes/wiki/Getting-Started)
    2. [Flask Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Flask-Setup)
 2. Flask and React
-   1. [Package Structure]
-   2. [Webpack Setup]
+   1. [Package Structure](https://github.com/ppak10/Flask-React-Notes/wiki/Package-Structure)
+   2. [Webpack Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Webpack-Setup)
