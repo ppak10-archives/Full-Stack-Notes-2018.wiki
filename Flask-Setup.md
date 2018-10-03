@@ -1,4 +1,4 @@
-# Setting up Environment Variables for Flask
+## Setting up Environment Variables for Flask
 To run a flask app with environment variables create a simple ```hello.py``` in a folder or clone from the Hello-World branch in the repository
 After either creating or cloning the ```hello.py``` file, its contents should include:
 ```python
@@ -57,6 +57,6 @@ To change the debug environment variable manually, type in:
 export FLASK_DEBUG = 1
 ```
 The value of ```1``` sets debug to true and the value of ```0``` sets debug to false
-# References
+## References
 1. [Flask Hello World](http://flask.pocoo.org)
 2. [Python Flask Tutorial: Full-Featured Web App Part 1 - Getting Started](https://www.youtube.com/watch?v=MwZwr5Tvyxo&list=PL-osiE80TeTs4UjLw5MM6OjgkjFeUxCYH&index=1)
