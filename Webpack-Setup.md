@@ -1,1 +1,1 @@
-## Setting up Webpack
+## Adding Webpack to project
