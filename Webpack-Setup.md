@@ -1,1 +1,8 @@
-## Adding Webpack to project
+## Why Webpack was added to this project
+In order for this project to function properly, we will use Webpack as a tool to package the React ```.jsx``` files in a readable format for the browser. For the process of integrating React into Flask, I followed a few steps from ***[The Ultimate Flask Front-End](https://realpython.com/the-ultimate-flask-front-end/)***. However, in their method of attaching React to Flask they used [Bower](https://bower.io) in addition to NPM. For this project I decided to just use NPM as my primary package manager as from doing a bit a research, I did not see Bower offering anything that NPM could not do. More reasons could be found [here](https://www.quora.com/Why-use-Bower-when-there-is-npm) on why I did not decide to add Bower as an extra package manager. However, one thing that Bower did do was automatically package the code for the browser so that the user does not have to fiddle with Webpack. Since NPM does not automatically do that, we need to add and configure Webpack ourself so that the code is readable for the browser.
+## Installing Webpack
+
+## References
+1. [The Ultimate Flask Front-End Part-1](https://realpython.com/the-ultimate-flask-front-end/)
+2. [Why use Bower when there is npm?](https://www.quora.com/Why-use-Bower-when-there-is-npm)
+3. [WHAT IS WEBPACK, HOW DOES IT WORK? | Webpack 2 Basics Tutorial](https://www.youtube.com/watch?v=GU-2T7k9NfI&list=PL55RiY5tL51rcCnrOrZixuOsZhAHHy6os)
