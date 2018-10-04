@@ -6,7 +6,7 @@
 ## Flask Introduction
 1. [Getting Started](https://github.com/ppak10/Flask-React-Notes/wiki/Getting-Started)
 2. [Hello World](https://github.com/ppak10/Flask-React-Notes/wiki/Hello-World)
-## Flask and React
+## JavaScript Front-end
 1. [Package Structure](https://github.com/ppak10/Flask-React-Notes/wiki/Package-Structure)
 2. [Webpack Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Webpack-Setup)
    1. [Babel](https://github.com/ppak10/Flask-React-Notes/wiki/Babel)
@@ -17,3 +17,4 @@
 4. [Style Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Style-Setup)
    1. [Sass Preprocessor](https://github.com/ppak10/Flask-React-Notes/wiki/Sass-Preprocessor)
    2. [Bootstrap Framework](https://github.com/ppak10/Flask-React-Notes/wiki/Bootstrap-Framework)
+## Python Back-end
