@@ -10,6 +10,7 @@
 1. [Package Structure](https://github.com/ppak10/Flask-React-Notes/wiki/Package-Structure)
 2. [Webpack Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Webpack-Setup)
    1. [Babel](https://github.com/ppak10/Flask-React-Notes/wiki/Babel)
+   2. [Development Server](https://github.com/ppak10/Flask-React-Notes/wiki/Development-Server)
 3. [React Setup](https://github.com/ppak10/Flask-React-Notes/wiki/React-Setup)
    1. [React Router](https://github.com/ppak10/Flask-React-Notes/wiki/React-Router)
    2. [Redux](https://github.com/ppak10/Flask-React-Notes/wiki/Redux)
