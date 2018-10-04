@@ -12,5 +12,5 @@
       1. [React Router](https://github.com/ppak10/Flask-React-Notes/wiki/React-Router)
       2. [Redux](https://github.com/ppak10/Flask-React-Notes/wiki/Redux)
    4. [Style Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Style-Setup)
-      1. [Sass Preprocessor](https://github.com/ppak10/Flask-React-Notes/wiki/Sass-Precompiler)
+      1. [Sass Preprocessor](https://github.com/ppak10/Flask-React-Notes/wiki/Sass-Preprocessor)
       2. [Bootstrap Framework](https://github.com/ppak10/Flask-React-Notes/wiki/Bootstrap-Framework)
