@@ -1,4 +1,4 @@
-## Setting up Environment Variables for Flask
+## Testing Flask
 To run a flask app with environment variables create a simple ```hello.py``` in a folder or clone from the Hello-World branch in the repository
 After either creating or cloning the ```hello.py``` file, its contents should include:
 ```python
@@ -13,6 +13,7 @@ def hello():
 if __name__ == '__main__':
     app.run(debug=True)
 ```
+## Running Flask through Environment Variables
 After verifying the contents of the file are as follows, open terminal and cd into the folder containing ```hello.py``` and type in the following command:
 ```
 export FLASK_APP = hello.py
@@ -35,6 +36,7 @@ This should output:
  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 ```
 Showing that the Flask app is running correctly on ```localhost:5000``` with debug mode off
+## Running Flask with Debug
 To run with debug mode, call the script directly with the command:
 ```
 python3 hello.py
