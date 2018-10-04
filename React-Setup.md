@@ -1,1 +1,1 @@
-## Setting up React
+## Why use React?
