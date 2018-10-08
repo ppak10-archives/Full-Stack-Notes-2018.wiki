@@ -16,4 +16,8 @@
    4. [React Setup](https://github.com/ppak10/Flask-React-Notes/wiki/React-Setup)
       1. [React Router](https://github.com/ppak10/Flask-React-Notes/wiki/React-Router)
    5. [Redux Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Redux-Setup)
+      1. [Basics: Todo List](https://github.com/ppak10/Flask-React-Notes/wiki/Redux-Basics)
+      2. [Async: Reddit](https://github.com/ppak10/Flask-React-Notes/wiki/Redux-Async)
+      3. [Mix: Subreddits](https://github.com/ppak10/Flask-React-Notes/wiki/Redux-Mix)
+      4. [API: Medium](https://github.com/ppak10/Flask-React-Notes/wiki/Redux-API)
 3. Python Back-end
