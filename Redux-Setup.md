@@ -6,33 +6,33 @@ To install Redux into the project open the install the base Redux modules ```red
 npm install --save redux react-redux
 ```
 Once these modules are installed, create a ```containers``` folder to hold the necessary container files that will be used later with Redux. In the ```containers``` folder directory, create a file called ```Root.js``` to set the base for Redux. The file should look somewhat like this:
-```javascript
+```jsx
 import React, { Component } from 'react';
 import { BrowserRouter, Switch } from 'react-router-dom';
 ```
->```javascript
+>```jsx
 >import { Provider } from 'react-redux';
 >```
-```javascript
+```jsx
 import App from '../components/App.js';
 ```
->```javascript
+>```jsx
 >import configureStore from '../store.js';
 >const store = configureStore()
 >```
-```javascript
+```jsx
 class Root extends Component {
   render () {
     return (
       <BrowserRouter>
         <Switch>
 ```
->```javascript
+>```jsx
 >          <Provider store = { store }>
 >             <App />
 >           </Provider>
 >```
-```javascript
+```jsx
         </Switch>
       </BrowserRouter>
     )
