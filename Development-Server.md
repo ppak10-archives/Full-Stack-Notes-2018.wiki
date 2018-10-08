@@ -16,17 +16,19 @@ npm run dev
 ```
 ## Configuring the Development Server
 In order for the Webpack development server to work properly, we need to add some files and configure some settings. Open the ```webpack.config.js``` file and add the following settings:
-```javascript
+
+### [```webpack.config.js```](https://github.com/ppak10/Flask-JavaScript-Notes/blob/master/flask-javascript/webpack.config.js)
+```jsx
 module.exports = {
   mode: 'production',
 ```
->```javascript
+>```jsx
 >  devServer:{
 >    historyApiFallback: true,
 >    port: 9000
 >  },
 >```
-```javascript
+```jsx
   entry: ['@babel/polyfill','./src'],
   output: {
     path: __dirname + '/server/static/js',
@@ -39,6 +41,8 @@ module.exports = {
     rules: [
 ```
 This will allow for the Webpack development server to run on port 9000 and defers routing to React-Router (which will be added later)if the page is reloaded. With this we also need to add another HTML file for the Webpack development server to use as a base for the JavaScript bundle. In the main directory of the project, add the file ```index.html``` with the following contents:
+
+### [```index.html```](https://github.com/ppak10/Flask-JavaScript-Notes/blob/master/flask-javascript/index.html)
 ```html
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
