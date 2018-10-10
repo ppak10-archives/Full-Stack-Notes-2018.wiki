@@ -7,7 +7,7 @@
 1. [Getting Started](https://github.com/ppak10/Flask-React-Notes/wiki/Getting-Started)
 2. [Hello World](https://github.com/ppak10/Flask-React-Notes/wiki/Hello-World)
 ## JavaScript Front-end
-1. [Package Structure](https://github.com/ppak10/Flask-React-Notes/wiki/Package-Structure)
+1. [Project Structure](https://github.com/ppak10/Flask-React-Notes/wiki/Project-Structure)
 2. [Webpack Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Webpack-Setup)
    1. [Babel](https://github.com/ppak10/Flask-React-Notes/wiki/Babel)
    2. [Development Server](https://github.com/ppak10/Flask-React-Notes/wiki/Development-Server)
