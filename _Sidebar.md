@@ -18,6 +18,7 @@
    2. [Bootstrap Framework](https://github.com/ppak10/Full-Stack-Notes/wiki/Bootstrap-Framework)
 4. [React Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/React-Setup)
    1. [React Router](https://github.com/ppak10/Full-Stack-Notes/wiki/React-Router)
+   2. [Basics: Tic Tac Toe](https://github.com/ppak10/Full-Stack-Notes/wiki/React-Basics)
 5. [Redux Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Redux-Setup)
    1. [Basics: Todo List](https://github.com/ppak10/Full-Stack-Notes/wiki/Redux-Basics)
    2. [Async: Reddit](https://github.com/ppak10/Full-Stack-Notes/wiki/Redux-Async)
