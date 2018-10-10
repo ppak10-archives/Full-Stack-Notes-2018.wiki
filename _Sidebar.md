@@ -1,6 +1,6 @@
 # [Wiki](https://github.com/ppak10/Flask-React-Notes/wiki)
 ## [Repository](https://github.com/ppak10/Flask-React-Notes)
-###### Branches
+### Branches
 1. [Master](https://github.com/ppak10/Flask-React-Notes/tree/master)
 2. [Hello-World](https://github.com/ppak10/Flask-React-Notes/tree/Hello-World)
 ## Flask Introduction
