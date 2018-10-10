@@ -1,9 +1,10 @@
 ###### Outlined here are the steps to use when implementing [Flask](http://flask.pocoo.org) web framework for the first time
 
 ## Wiki Outline
-1. Flask Introduction
-   1. [Getting Started](https://github.com/ppak10/Flask-React-Notes/wiki/Getting-Started)
-   2. [Hello World](https://github.com/ppak10/Flask-React-Notes/wiki/Hello-World)
+1. [Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Introduction)
+   1. Flask Introduction
+      1. [Getting Started](https://github.com/ppak10/Flask-React-Notes/wiki/Getting-Started)
+      2. [Hello World](https://github.com/ppak10/Flask-React-Notes/wiki/Hello-World)
 2. JavaScript Front-end
    1. [Project Structure](https://github.com/ppak10/Flask-React-Notes/wiki/Project-Structure)
    2. [Webpack Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Webpack-Setup)
