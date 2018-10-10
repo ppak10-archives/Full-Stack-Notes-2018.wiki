@@ -11,6 +11,6 @@ When creating a website that has multiple pages, templating HTML pages become ve
 ``` 
 The simplicity of this templating engine makes it useful for simple web applications but for more complex web apps it becomes a headache to try to nest blocks together to render a functional webpage. React solves this issue by structuring around modular components that can be imported regardless of what page wants it.
 ## What is React?
-
+React is a front-end renderer that allows for the developer to painlessly create interactive UIs and make it easy to design simple views for each state in the application. This declarative framework allows for React to efficiently update and render components based on changes in the data and also make it easier to debug. The framework relies on components that manage their own state and then are composed to make complex UIs. The component logic is written in JavaScript instead of templates so that the data can be easily passed through the app rather than keeping the state in the DOM. Since React is very flexible, it can be added to existing technology stacks without rewriting much of the existing code.
 ## References
 1. [Jinja2](http://jinja.pocoo.org)
