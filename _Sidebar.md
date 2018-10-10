@@ -3,9 +3,10 @@
 ### Branches
 1. [Master](https://github.com/ppak10/Flask-React-Notes/tree/master)
 2. [Hello-World](https://github.com/ppak10/Flask-React-Notes/tree/Hello-World)
-## Flask Introduction
-1. [Getting Started](https://github.com/ppak10/Flask-React-Notes/wiki/Getting-Started)
-2. [Hello World](https://github.com/ppak10/Flask-React-Notes/wiki/Hello-World)
+## Introduction
+1. Flask Introduction
+   1. [Getting Started](https://github.com/ppak10/Flask-React-Notes/wiki/Getting-Started)
+   2. [Hello World](https://github.com/ppak10/Flask-React-Notes/wiki/Hello-World)
 ## JavaScript Front-end
 1. [Project Structure](https://github.com/ppak10/Flask-React-Notes/wiki/Project-Structure)
 2. [Webpack Setup](https://github.com/ppak10/Flask-React-Notes/wiki/Webpack-Setup)
