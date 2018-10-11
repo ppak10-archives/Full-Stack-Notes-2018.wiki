@@ -108,5 +108,61 @@ class TicTacToeGame extends Component {
 }
 export default TicTacToeGame                                                   
 ```
+## Board Component
+This component here takes in props in order to display the corresponding square components onto the game board.
+
+### [```components/TicTacToeBoard/index.js```](https://github.com/ppak10/Full-Stack-Notes/blob/master/flask-javascript/src/components/TicTacToeBoard/index.js)
+```jsx
+import React from 'react';
+import PropTypes from 'prop-types'
+import Square from '../TicTacToeSquare';
+
+const TicTacToeBoard = ({ squares, onClick }) => (
+  <div>
+    <div className = "board-row">
+      <Square value = { squares[0] } onClick = { () => onClick(0) }/>
+      <Square value = { squares[1] } onClick = { () => onClick(1) }/>
+      <Square value = { squares[2] } onClick = { () => onClick(2) }/>
+    </div>
+    <div className = "board-row">
+      <Square value = { squares[3] } onClick = { () => onClick(3) }/>
+      <Square value = { squares[4] } onClick = { () => onClick(4) }/>
+      <Square value = { squares[5] } onClick = { () => onClick(5) }/>
+    </div>
+    <div className = "board-row">
+      <Square value = { squares[6] } onClick = { () => onClick(6) }/>
+      <Square value = { squares[7] } onClick = { () => onClick(7) }/>
+      <Square value = { squares[8] } onClick = { () => onClick(8) }/>
+    </div>
+  </div>
+)
+
+TicTacToeBoard.propTypes = { 
+  squares: PropTypes.array.isRequired,                                          
+  onClick: PropTypes.func.isRequired,
+}
+export default TicTacToeBoard
+```
+## Square Component
+
+### [```components/TicTacToeSquare/index.js```](https://github.com/ppak10/Full-Stack-Notes/blob/master/flask-javascript/src/components/TicTacToeSquare/index.js)
+```jsx
+import React from 'react'
+import PropTypes from 'prop-types'
+
+const TicTacToeSquare = ({ value, onClick }) => (
+  <button className = "square btn btn-outline-secondary" onClick = {
+    () => onClick()
+  }>
+    { value }
+  </button>
+);
+
+TicTacToeSquare.propTypes = {
+  value: PropTypes.number.isRequired,
+}
+
+export default TicTacToeSquare
+```
 ## References
 1. [React Tutorial](https://reactjs.org/tutorial/tutorial.html)
