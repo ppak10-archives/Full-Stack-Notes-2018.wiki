@@ -2,3 +2,4 @@
 ## References
 1. [Webpack Codesplitting](https://webpack.js.org/guides/code-splitting/)
 2. [React Codesplitting](https://reactjs.org/docs/code-splitting.html)
+3. [Webpack Config](https://gist.github.com/gaearon/ca6e803f5c604d37468b0091d9959269)
