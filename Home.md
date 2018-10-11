@@ -10,7 +10,6 @@
    2. [Webpack Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Webpack-Setup)
       1. [Babel](https://github.com/ppak10/Full-Stack-Notes/wiki/Babel)
       2. [Development Server](https://github.com/ppak10/Full-Stack-Notes/wiki/Development-Server)
-      3. [Code Splitting](https://github.com/ppak10/Full-Stack-Notes/wiki/Code-Splitting)
    3. [Style Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Style-Setup)
       1. [Sass Preprocessor](https://github.com/ppak10/Full-Stack-Notes/wiki/Sass-Preprocessor)
       2. [Bootstrap Framework](https://github.com/ppak10/Full-Stack-Notes/wiki/Bootstrap-Framework)
