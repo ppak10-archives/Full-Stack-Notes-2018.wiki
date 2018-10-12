@@ -10,8 +10,9 @@
 ## JavaScript Front-end
 1. [Project Structure](https://github.com/ppak10/Full-Stack-Notes/wiki/Project-Structure)
 2. [Webpack Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Webpack-Setup)
-   1. [Babel](https://github.com/ppak10/Full-Stack-Notes/wiki/Babel)
-   2. [Development Server](https://github.com/ppak10/Full-Stack-Notes/wiki/Development-Server)
+   1. [Config](https://github.com/ppak10/Full-Stack-Notes/wiki/Config)
+   2. [Babel](https://github.com/ppak10/Full-Stack-Notes/wiki/Babel)
+   3. [Development Server](https://github.com/ppak10/Full-Stack-Notes/wiki/Development-Server)
 3. [Style Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Style-Setup)
    1. [Sass Preprocessor](https://github.com/ppak10/Full-Stack-Notes/wiki/Sass-Preprocessor)
    2. [Bootstrap Framework](https://github.com/ppak10/Full-Stack-Notes/wiki/Bootstrap-Framework)
