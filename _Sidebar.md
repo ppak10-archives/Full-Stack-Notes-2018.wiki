@@ -1,6 +1,5 @@
 # [Wiki](https://github.com/ppak10/Full-Stack-Notes/wiki)
 ## [Repository](https://github.com/ppak10/Full-Stack-Notes)
-### Branches
 1. [Master](https://github.com/ppak10/Full-Stack-Notes/tree/master)
 2. [Hello-World](https://github.com/ppak10/Full-Stack-Notes/tree/Hello-World)
 ## [Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Introduction)
