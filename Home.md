@@ -1,5 +1,43 @@
-###### Outlined here are the steps to use when implementing [Flask](http://flask.pocoo.org) web framework for the first time
-
+## Project Structure
+The project uses a mix of both Python and JavaScript libraries so towards the end, the repository should look something like this:
+```
+Full-Stack-Notes
+├── dev.sh
+├── install.sh
+├── run.sh
+└── flask-javascript
+    ├── webpack.config.js
+    ├── index.html
+    ├── package-lock.json
+    ├── package.json
+    ├── run.py
+    ├── node_modules
+    ├── config
+    │   ├── common.js
+    │   ├── dev.js
+    │   └── prod.js
+    ├── server
+    │   ├── __init__.py
+    │   ├── config.py
+    │   ├── base
+    │   │   └── __init__.py
+    │   ├── static
+    │   │   ├── dist
+    │   │   └── models
+    │   └── templates
+    │       └── layout.html
+    └── src
+        ├── index.js
+        ├── store.js
+        ├── actions
+        ├── components
+        │   └── App.js
+        ├── containers
+        │   └── Root.js
+        ├── pages
+        ├── reducers
+        └── style
+```
 ## Wiki Outline
 1. [Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Introduction)
    1. Flask Introduction
