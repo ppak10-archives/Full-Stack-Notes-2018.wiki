@@ -4,9 +4,9 @@
 1. [Master](https://github.com/ppak10/Full-Stack-Notes/tree/master)
 2. [Hello-World](https://github.com/ppak10/Full-Stack-Notes/tree/Hello-World)
 ## Introduction
-1. Flask Introduction
-   1. [Getting Started](https://github.com/ppak10/Full-Stack-Notes/wiki/Getting-Started)
+1. [Flask Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Flask-Introduction)
    2. [Hello World](https://github.com/ppak10/Full-Stack-Notes/wiki/Hello-World)
+2. [Node Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Node-Introduction)
 ## [JavaScript Front-end](https://github.com/ppak10/Full-Stack-Notes/wiki/JavaScript-Front-end)
 1. [Webpack Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Webpack-Setup)
    1. [Config](https://github.com/ppak10/Full-Stack-Notes/wiki/Config)
