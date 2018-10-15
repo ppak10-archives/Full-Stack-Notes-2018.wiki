@@ -14,6 +14,7 @@
    3. [Style Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Style-Setup)
       1. [Sass Preprocessor](https://github.com/ppak10/Full-Stack-Notes/wiki/Sass-Preprocessor)
       2. [Bootstrap Framework](https://github.com/ppak10/Full-Stack-Notes/wiki/Bootstrap-Framework)
+      3. [Font Awesome](https://github.com/ppak10/Full-Stack-Notes/wiki/Font-Awesome)
    4. [React Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/React-Setup)
       1. [React Router](https://github.com/ppak10/Full-Stack-Notes/wiki/React-Router)
       2. [Basics: Tic Tac Toe](https://github.com/ppak10/Full-Stack-Notes/wiki/React-Basics)
