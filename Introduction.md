@@ -38,3 +38,4 @@ brew install python3
 ```
 This should install python3 if it has not already been installed
 ## References
+1. [Install Python 3 on Mac OS X](https://wsvincent.com/install-python3-mac/)
