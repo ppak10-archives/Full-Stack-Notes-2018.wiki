@@ -1,3 +1,4 @@
+This wiki page is meant to provide the general concepts touched upon when creating a full-stack webpage with minimal framework. The wiki content on the right will guide you step-by-step through the build process from front-end to back-end.
 ## Project Structure
 The project uses a mix of both Python and JavaScript libraries so towards the end, the repository should look something like this:
 ```
