@@ -1,4 +1,4 @@
-# [Wiki](https://github.com/ppak10/Full-Stack-Notes/wiki)
+# [Full Stack Wiki](https://github.com/ppak10/Full-Stack-Notes/wiki)
 ## [Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Introduction)
 1. [Flask Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Flask-Introduction)
    2. [Hello World](https://github.com/ppak10/Full-Stack-Notes/wiki/Hello-World)
