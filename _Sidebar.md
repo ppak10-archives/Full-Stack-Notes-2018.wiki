@@ -19,7 +19,7 @@
    1. [Basics: Todo List](https://github.com/ppak10/Full-Stack-Notes/wiki/Redux-Basics)
    2. [Async: Reddit](https://github.com/ppak10/Full-Stack-Notes/wiki/Redux-Async)
    3. [Mix: Subreddits](https://github.com/ppak10/Full-Stack-Notes/wiki/Redux-Mix)
-   4. [API: Medium](https://github.com/ppak10/Full-Stack-Notes/wiki/Redux-API)
-5. Performance
+5. [API Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Front-end-API-Setup)
+6. Performance
    1. [Code Splitting](https://github.com/ppak10/Full-Stack-Notes/wiki/Code-Splitting)
 ## Python Back-end
