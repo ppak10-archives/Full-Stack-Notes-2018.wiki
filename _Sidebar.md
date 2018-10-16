@@ -5,7 +5,7 @@
 3. [Node Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Node-Introduction)
 ## [JavaScript Front-end](https://github.com/ppak10/Full-Stack-Notes/wiki/JavaScript-Front-end)
 1. [Webpack Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Webpack-Setup)
-   1. [Config](https://github.com/ppak10/Full-Stack-Notes/wiki/Config)
+   1. [Config Files](https://github.com/ppak10/Full-Stack-Notes/wiki/Webpack-Config-Files)
    2. [Babel](https://github.com/ppak10/Full-Stack-Notes/wiki/Babel)
    3. [Development Server](https://github.com/ppak10/Full-Stack-Notes/wiki/Development-Server)
 2. [Style Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Style-Setup)
