@@ -6,6 +6,7 @@ At its simplest, a website operates through sending content from a server to the
 4. Provide a front-end client interface through a mix of several languages such as HTML, JavaScript, and CSS
 5. Understand project management schemes such as Agile, SCRUM, or Kanban
 
-A full-stack developer doesn't necessarily have to be an expert in all the things front-end and back-end, but rather have a good understanding, "in the pieces of the stack in which they work [with the] most".
+A full-stack developer doesn't necessarily have to be an expert in all the things front-end and back-end, but rather have a good understanding, "in the pieces of the stack in which they work [with the] most". A good roadmap of the skills and features needed to be a good front-end or back-end developer can be found [here](https://github.com/kamranahmedse/developer-roadmap).
 ## References
-1. https://www.quora.com/What-does-the-term-full-stack-programmer-mean-What-are-the-defining-traits-of-a-full-stack-programmer
+1. [What is a full-stack developer](https://www.quora.com/What-does-the-term-full-stack-programmer-mean-What-are-the-defining-traits-of-a-full-stack-programmer)
+2. [Developer Roadmap 2018](https://github.com/kamranahmedse/developer-roadmap)
