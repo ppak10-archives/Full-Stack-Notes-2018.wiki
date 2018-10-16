@@ -1,4 +1,3 @@
-## Introduction
 ## Installing Python 3
 To install Python 3 and Flask from terminal on Mac, follow these steps:
 1. Install [Homebrew](https://brew.sh) if not already installed by pasting this command into the terminal prompt:
