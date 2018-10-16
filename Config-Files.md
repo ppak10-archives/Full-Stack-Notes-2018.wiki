@@ -1,0 +1,3 @@
+## Using Development and Production Configuration Files
+Development and production versions of a website serve different purposes; the development version is better suited to help the developer make and view changes whereas the production version provides an environment suited towards the end user. Typically, these versions are built with different settings and thus will have differences in the Webpack configuration file. This issue can be solved through using multiple Webpack config files, each specific to production or development.
+## References 
