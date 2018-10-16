@@ -3,7 +3,7 @@
 1. [Python Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Python-Introduction)
 2. [Flask Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Flask-Introduction)
 3. [Node Introduction](https://github.com/ppak10/Full-Stack-Notes/wiki/Node-Introduction)
-## [React-Redux Front-end](https://github.com/ppak10/Full-Stack-Notes/wiki/React-and-Redux)
+## [React Front-end](https://github.com/ppak10/Full-Stack-Notes/wiki/React-Framework)
 1. [Webpack Setup](https://github.com/ppak10/Full-Stack-Notes/wiki/Webpack-Setup)
    1. [Config Files](https://github.com/ppak10/Full-Stack-Notes/wiki/Webpack-Config-Files)
    2. [Babel](https://github.com/ppak10/Full-Stack-Notes/wiki/Babel)
